@@ -1,0 +1,33 @@
+{
+  "name": "02-typescript",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Chặng 2: Học TypeScript từ đầu",
+  "type": "module",
+  "scripts": {
+    "bai02": "tsx lessons/02-kieu-co-ban/lesson.ts",
+    "bai03": "tsx lessons/03-interface-va-type-alias/lesson.ts",
+    "bai04": "tsx lessons/04-ham/lesson.ts",
+    "bai05": "tsx lessons/05-mang-tuple-enum/lesson.ts",
+    "bai06": "tsx lessons/06-class/lesson.ts",
+    "bai07": "tsx lessons/07-generic/lesson.ts",
+    "bai08": "tsx lessons/08-union-intersection/lesson.ts",
+    "bai09": "tsx lessons/09-utility-types/lesson.ts",
+    "bai10": "tsx lessons/10-du-an-thuc-hanh/lesson.ts",
+    "dapan02": "tsx lessons/02-kieu-co-ban/solution.ts",
+    "dapan03": "tsx lessons/03-interface-va-type-alias/solution.ts",
+    "dapan04": "tsx lessons/04-ham/solution.ts",
+    "dapan05": "tsx lessons/05-mang-tuple-enum/solution.ts",
+    "dapan06": "tsx lessons/06-class/solution.ts",
+    "dapan07": "tsx lessons/07-generic/solution.ts",
+    "dapan08": "tsx lessons/08-union-intersection/solution.ts",
+    "dapan09": "tsx lessons/09-utility-types/solution.ts",
+    "dapan10": "tsx lessons/10-du-an-thuc-hanh/solution.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/node": "^26.4.0",
+    "tsx": "^4.19.1",
+    "typescript": "^5.6.3"
+  }
+}

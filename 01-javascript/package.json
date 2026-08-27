@@ -1,0 +1,29 @@
+{
+  "name": "01-javascript",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Chặng 1: Học JavaScript từ đầu",
+  "type": "module",
+  "scripts": {
+    "bai02": "node lessons/02-bien-va-kieu-du-lieu/lesson.js",
+    "bai03": "node lessons/03-toan-tu-va-ep-kieu/lesson.js",
+    "bai04": "node lessons/04-cau-truc-dieu-kien/lesson.js",
+    "bai05": "node lessons/05-vong-lap/lesson.js",
+    "bai06": "node lessons/06-ham-va-closure/lesson.js",
+    "bai07": "node lessons/07-mang-array/lesson.js",
+    "bai08": "node lessons/08-object-va-destructuring/lesson.js",
+    "bai09": "node lessons/09-class-va-oop/lesson.js",
+    "bai10": "node lessons/10-bat-dong-bo-async/lesson.js",
+    "bai11": "node lessons/11-module-import-export/lesson.js",
+    "dapan02": "node lessons/02-bien-va-kieu-du-lieu/solution.js",
+    "dapan03": "node lessons/03-toan-tu-va-ep-kieu/solution.js",
+    "dapan04": "node lessons/04-cau-truc-dieu-kien/solution.js",
+    "dapan05": "node lessons/05-vong-lap/solution.js",
+    "dapan06": "node lessons/06-ham-va-closure/solution.js",
+    "dapan07": "node lessons/07-mang-array/solution.js",
+    "dapan08": "node lessons/08-object-va-destructuring/solution.js",
+    "dapan09": "node lessons/09-class-va-oop/solution.js",
+    "dapan10": "node lessons/10-bat-dong-bo-async/solution.js",
+    "dapan11": "node lessons/11-module-import-export/solution.js"
+  }
+}
