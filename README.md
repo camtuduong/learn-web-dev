@@ -15,13 +15,13 @@ vấn đề nó giải quyết) trước khi đi vào thực hành, để bạn 
 
 ## Lộ trình 5 chặng
 
-| Chặng | Thư mục                             | Nội dung                                                       | Điều kiện                        |
-| ----- | ----------------------------------- | -------------------------------------------------------------- | -------------------------------- |
-| 1️⃣    | [`01-javascript/`](./01-javascript) | JavaScript thuần từ biến, kiểu dữ liệu đến async, module, DOM | Chỉ cần Node.js                  |
-| 2️⃣    | [`02-typescript/`](./02-typescript) | TypeScript: thêm "lớp áo giáp" kiểu dữ liệu cho JS            | Xong chặng 1                     |
-| 3️⃣    | [`03-react/`](./03-react)           | React: xây giao diện người dùng bằng component                 | Xong chặng 1                     |
-| 4️⃣    | [`04-java/`](./04-java)             | Java: OOP từ biến đến Stream/Lambda — 13 bài                   | Cần cài Java 21 (xem README)     |
-| 5️⃣    | [`05-playwright/`](./05-playwright) | Playwright (TS): kiểm thử E2E tự động trình duyệt — 10 bài    | Chỉ cần Node.js                  |
+| Chặng | Thư mục                             | Nội dung                                                      | Điều kiện                    |
+| ----- | ----------------------------------- | ------------------------------------------------------------- | ---------------------------- |
+| 1️⃣    | [`01-javascript/`](./01-javascript) | JavaScript thuần từ biến, kiểu dữ liệu đến async, module, DOM | Chỉ cần Node.js              |
+| 2️⃣    | [`02-typescript/`](./02-typescript) | TypeScript: thêm "lớp áo giáp" kiểu dữ liệu cho JS            | Xong chặng 1                 |
+| 3️⃣    | [`03-react/`](./03-react)           | React: xây giao diện người dùng bằng component                | Xong chặng 1                 |
+| 4️⃣    | [`04-java/`](./04-java)             | Java: OOP từ biến đến Stream/Lambda — 13 bài                  | Cần cài Java 21 (xem README) |
+| 5️⃣    | [`05-playwright/`](./05-playwright) | Playwright (TS): kiểm thử E2E tự động trình duyệt — 10 bài    | Chỉ cần Node.js              |
 
 > Chặng 4 (Java) và 5 (Playwright) **độc lập** — có thể học song song với bất kỳ chặng nào.
 
