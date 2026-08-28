@@ -53,19 +53,25 @@ nhỏ, và một dòng tổng kết ở cuối. Mục tiêu: sửa file `lesson.
 
 ## 🗺️ Danh sách bài học
 
-| #   | Bài học                                                                   | Bạn sẽ học được gì                                                        |
-| --- | ------------------------------------------------------------------------- | ------------------------------------------------------------------------- |
-| 02  | [Biến và kiểu dữ liệu](./lessons/02-bien-va-kieu-du-lieu/lesson.js)       | `let`/`const`/`var`, các kiểu dữ liệu nguyên thuỷ, `typeof`               |
-| 03  | [Toán tử và ép kiểu](./lessons/03-toan-tu-va-ep-kieu/lesson.js)           | Toán tử số học/so sánh/logic, `==` vs `===`, ép kiểu ngầm                 |
-| 04  | [Cấu trúc điều kiện](./lessons/04-cau-truc-dieu-kien/lesson.js)           | `if/else`, `switch`, toán tử ba ngôi                                      |
-| 05  | [Vòng lặp](./lessons/05-vong-lap/lesson.js)                               | `for`, `while`, `for...of`, `for...in`, `break`/`continue`                |
-| 06  | [Hàm và closure](./lessons/06-ham-va-closure/lesson.js)                   | Khai báo hàm, arrow function, scope, closure                              |
-| 07  | [Mảng (Array)](./lessons/07-mang-array/lesson.js)                         | `map`/`filter`/`reduce`/`find`... — nền tảng để học React sau này         |
-| 08  | [Object và Destructuring](./lessons/08-object-va-destructuring/lesson.js) | Object, spread `...`, destructuring                                       |
-| 09  | [Class và OOP](./lessons/09-class-va-oop/lesson.js)                       | `class`, `constructor`, kế thừa `extends`                                 |
-| 10  | [Bất đồng bộ (Async)](./lessons/10-bat-dong-bo-async/lesson.js)           | Callback, `Promise`, `async`/`await`                                      |
-| 11  | [Module: import/export](./lessons/11-module-import-export/lesson.js)      | Chia code thành nhiều file, `import`/`export`                             |
-| 12  | [DOM và sự kiện](./lessons/12-dom-va-su-kien/index.html)                  | Thao tác trực tiếp với trang web (không dùng React) + dự án Todo List nhỏ |
+| #   | Bài học                                                                              | Bạn sẽ học được gì                                                                |
+| --- | ------------------------------------------------------------------------------------ | --------------------------------------------------------------------------------- |
+| 02  | [Biến và kiểu dữ liệu](./lessons/02-bien-va-kieu-du-lieu/lesson.js)                  | `let`/`const`/`var`, các kiểu dữ liệu nguyên thuỷ, `typeof`                       |
+| 03  | [Toán tử và ép kiểu](./lessons/03-toan-tu-va-ep-kieu/lesson.js)                      | Toán tử số học/so sánh/logic, `==` vs `===`, ép kiểu ngầm                         |
+| 04  | [Cấu trúc điều kiện](./lessons/04-cau-truc-dieu-kien/lesson.js)                      | `if/else`, `switch`, toán tử ba ngôi                                              |
+| 05  | [Vòng lặp](./lessons/05-vong-lap/lesson.js)                                          | `for`, `while`, `for...of`, `for...in`, `break`/`continue`                        |
+| 06  | [Hàm và closure](./lessons/06-ham-va-closure/lesson.js)                              | Khai báo hàm, arrow function, scope, closure                                      |
+| 07  | [Mảng (Array)](./lessons/07-mang-array/lesson.js)                                    | `map`/`filter`/`reduce`/`find`... — nền tảng để học React sau này                 |
+| 08  | [Object và Destructuring](./lessons/08-object-va-destructuring/lesson.js)            | Object, spread `...`, destructuring                                               |
+| 09  | [Class và OOP](./lessons/09-class-va-oop/lesson.js)                                  | `class`, `constructor`, kế thừa `extends`                                         |
+| 10  | [Bất đồng bộ (Async)](./lessons/10-bat-dong-bo-async/lesson.js)                      | Callback, `Promise`, `async`/`await`                                              |
+| 11  | [Module: import/export](./lessons/11-module-import-export/lesson.js)                 | Chia code thành nhiều file, `import`/`export`                                     |
+| 12  | [DOM và sự kiện](./lessons/12-dom-va-su-kien/index.html)                             | Thao tác trực tiếp với trang web (không dùng React) + dự án Todo List nhỏ         |
+| 13  | [Cơ chế bên trong JS](./lessons/13-co-che-js/lesson.js)                              | Execution context, scope, hoisting, TDZ, `this`, prototype chain                  |
+| 14  | [Lập trình hàm & Immutability](./lessons/14-lap-trinh-ham-va-immutability/lesson.js) | Pure function, higher-order function, curry, compose, cập nhật bất biến           |
+| 15  | [Event Loop & Concurrency](./lessons/15-event-loop-va-concurrency/lesson.js)         | Microtask/macrotask, Promise combinators, retry, timeout, giới hạn song song      |
+| 16  | [Xử lý lỗi & Testing](./lessons/16-xu-ly-loi-va-testing/lesson.js)                   | Custom Error, Result pattern, validation, test double, bất biến lỗi               |
+| 17  | [Web APIs hiện đại](./lessons/17-web-api/lesson.js)                                  | URL, Intl, structuredClone, AbortController, EventTarget, storage pattern         |
+| 18  | [Dự án Todo nhiều module](./lessons/18-du-an-tong-hop/lesson.js)                     | Repository, service, EventEmitter, fs/promises, dependency injection, `node:test` |
 
 > 💡 Bài 12 có kèm dự án nhỏ [`todo-app/`](./lessons/12-dom-va-su-kien/todo-app/index.html) —
 > đây là bài **quan trọng nhất để hiểu vì sao React ra đời**: bạn sẽ tự tay viết một Todo
@@ -82,3 +88,19 @@ open lessons/12-dom-va-su-kien/index.html               # macOS
 ```
 
 Học xong chặng này, hãy sang [`../02-typescript/README.md`](../02-typescript/README.md).
+
+## 🧠 Tuyến nâng cao: cách học khác với bài 02–12
+
+Bài 02–12 dạy cú pháp và API thường dùng. Bài 13–18 chuyển sang câu hỏi **"vì sao code này
+chạy như vậy?"**:
+
+1. Trước khi chạy, hãy đoán output hoặc trạng thái cuối.
+2. Tự làm TODO trong `lesson.js`.
+3. Chạy lại bằng `npm run bai13` (hoặc bài tương ứng).
+4. Mở `solution.js` chỉ sau khi đã có giả thuyết của riêng bạn.
+5. Với bài 15, đọc cả thứ tự log và thời gian chạy; với bài 16, cố tình truyền dữ liệu
+   sai để quan sát lỗi; với bài 18, chạy thêm `npm run test:dapan18` để xem test runner
+   tích hợp của Node hoạt động như thế nào.
+
+Mục tiêu không chỉ là làm toàn bộ dấu ✅, mà là giải thích được **call stack, scope chain,
+microtask queue, reference/value, error boundary và trade-off hiệu năng** bằng lời của bạn.

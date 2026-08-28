@@ -17,7 +17,7 @@ vấn đề nó giải quyết) trước khi đi vào thực hành, để bạn 
 
 | Chặng | Thư mục                                 | Nội dung                                                      | Điều kiện         |
 | ----- | --------------------------------------- | ------------------------------------------------------------- | ----------------- |
-| 1️⃣    | [`01-javascript/`](./01-javascript)     | JavaScript thuần: biến → async → module → DOM                 | Chỉ cần Node.js   |
+| 1️⃣    | [`01-javascript/`](./01-javascript)     | JavaScript: nền tảng → DOM → runtime → async nâng cao → dự án | Chỉ cần Node.js   |
 | 2️⃣    | [`02-typescript/`](./02-typescript)     | TypeScript: kiểu tĩnh, interface, generic, utility types      | Xong chặng 1      |
 | 3️⃣    | [`03-react/`](./03-react)               | React: JSX → hooks → context → dự án Todo                     | Xong chặng 1      |
 | 4️⃣    | [`04-java/`](./04-java)                 | Java: biến → OOP → collections → Stream/Lambda (13 bài)       | Cài Java 21       |
@@ -56,7 +56,7 @@ Mỗi chặng đều có `README.md` riêng nói rõ lịch sử hình thành + 
 learn-web-dev/
 ├── 01-javascript/       # Chặng 1: JS thuần
 │   ├── helpers/check.js #   bộ công cụ tự chấm điểm
-│   └── lessons/02.../   #   mỗi bài 1 thư mục: lesson.js + solution.js
+│   └── lessons/02...18/  #   bài cơ bản, nâng cao và dự án nhiều module
 ├── 02-typescript/       # Chặng 2: TypeScript
 │   ├── helpers/check.ts
 │   └── lessons/02.../

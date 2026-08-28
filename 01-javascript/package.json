@@ -15,6 +15,13 @@
     "bai09": "node lessons/09-class-va-oop/lesson.js",
     "bai10": "node lessons/10-bat-dong-bo-async/lesson.js",
     "bai11": "node lessons/11-module-import-export/lesson.js",
+    "bai13": "node lessons/13-co-che-js/lesson.js",
+    "bai14": "node lessons/14-lap-trinh-ham-va-immutability/lesson.js",
+    "bai15": "node lessons/15-event-loop-va-concurrency/lesson.js",
+    "bai16": "node lessons/16-xu-ly-loi-va-testing/lesson.js",
+    "bai17": "node lessons/17-web-api/lesson.js",
+    "bai18": "node lessons/18-du-an-tong-hop/lesson.js",
+    "test:bai18": "node --test lessons/18-du-an-tong-hop/node-test.js",
     "dapan02": "node lessons/02-bien-va-kieu-du-lieu/solution.js",
     "dapan03": "node lessons/03-toan-tu-va-ep-kieu/solution.js",
     "dapan04": "node lessons/04-cau-truc-dieu-kien/solution.js",
@@ -24,6 +31,13 @@
     "dapan08": "node lessons/08-object-va-destructuring/solution.js",
     "dapan09": "node lessons/09-class-va-oop/solution.js",
     "dapan10": "node lessons/10-bat-dong-bo-async/solution.js",
-    "dapan11": "node lessons/11-module-import-export/solution.js"
+    "dapan11": "node lessons/11-module-import-export/solution.js",
+    "dapan13": "node lessons/13-co-che-js/solution.js",
+    "dapan14": "node lessons/14-lap-trinh-ham-va-immutability/solution.js",
+    "dapan15": "node lessons/15-event-loop-va-concurrency/solution.js",
+    "dapan16": "node lessons/16-xu-ly-loi-va-testing/solution.js",
+    "dapan17": "node lessons/17-web-api/solution.js",
+    "dapan18": "node lessons/18-du-an-tong-hop/solution.js",
+    "test:dapan18": "node --test lessons/18-du-an-tong-hop/node-test.solution.js"
   }
 }
