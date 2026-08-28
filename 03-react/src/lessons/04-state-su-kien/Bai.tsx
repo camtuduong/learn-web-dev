@@ -112,7 +112,7 @@ export function Bai04StateSuKien() {
   >([]);
 
   function chamDiem() {
-    const r = [];
+    const r: { mota: string; ok: boolean; chiTiet?: string }[] = [];
 
     // Kiểm tra BatTatDen
     const denEl = document.querySelector("#test-batatden p");

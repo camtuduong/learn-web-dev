@@ -18,8 +18,8 @@ vấn đề nó giải quyết) trước khi đi vào thực hành, để bạn 
 | Chặng | Thư mục                                 | Nội dung                                                      | Điều kiện         |
 | ----- | --------------------------------------- | ------------------------------------------------------------- | ----------------- |
 | 1️⃣    | [`01-javascript/`](./01-javascript)     | JavaScript: nền tảng → DOM → runtime → async nâng cao → dự án | Chỉ cần Node.js   |
-| 2️⃣    | [`02-typescript/`](./02-typescript)     | TypeScript: kiểu tĩnh, interface, generic, utility types      | Xong chặng 1      |
-| 3️⃣    | [`03-react/`](./03-react)               | React: JSX → hooks → context → dự án Todo                     | Xong chặng 1      |
+| 2️⃣    | [`02-typescript/`](./02-typescript)     | TypeScript: cơ bản → type system nâng cao → typed chat domain | Xong chặng 1      |
+| 3️⃣    | [`03-react/`](./03-react)               | React: cơ bản → render model → concurrency → chat dashboard   | Xong chặng 1      |
 | 4️⃣    | [`04-java/`](./04-java)                 | Java: biến → OOP → collections → Stream/Lambda (13 bài)       | Cài Java 21       |
 | 5️⃣    | [`05-playwright/`](./05-playwright)     | Playwright TS: E2E test, locators, mocking, capstone (10 bài) | Chỉ cần Node.js   |
 | 6️⃣    | [`06-sql-postgres/`](./06-sql-postgres) | SQL & PostgreSQL: CREATE TABLE → JOIN → index → transaction   | Cài PostgreSQL 16 |

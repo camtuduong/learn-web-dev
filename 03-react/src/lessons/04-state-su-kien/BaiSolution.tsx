@@ -55,7 +55,7 @@ export function Bai04StateSuKien() {
   >([]);
 
   function chamDiem() {
-    const r = [];
+    const r: { mota: string; ok: boolean; chiTiet?: string }[] = [];
     const denEl = document.querySelector("#test-batatden-s p");
     const batEl = document.querySelector("#test-batatden-s button");
     const truocBam = denEl?.textContent;

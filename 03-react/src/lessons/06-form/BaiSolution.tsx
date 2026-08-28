@@ -76,7 +76,7 @@ export function Bai06Form() {
     { mota: string; ok: boolean; chiTiet?: string }[]
   >([]);
   function chamDiem() {
-    const r = [];
+    const r: { mota: string; ok: boolean; chiTiet?: string }[] = [];
     const formTong = document.querySelector<HTMLFormElement>("#t-tongg-s form");
     const inputs = formTong?.querySelectorAll("input");
     const setter = Object.getOwnPropertyDescriptor(

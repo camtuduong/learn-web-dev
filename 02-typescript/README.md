@@ -65,17 +65,35 @@ dữ liệu do TypeScript báo.
 
 ## 🗺️ Danh sách bài học
 
-| #   | Bài học                                                                   | Bạn sẽ học được gì                                             |
-| --- | ------------------------------------------------------------------------- | -------------------------------------------------------------- |
-| 02  | [Kiểu cơ bản](./lessons/02-kieu-co-ban/lesson.ts)                         | Khai báo kiểu cho biến, `any` vs `unknown`, type inference     |
-| 03  | [Interface và Type Alias](./lessons/03-interface-va-type-alias/lesson.ts) | Định nghĩa "hình dạng" của object, `interface` vs `type`       |
-| 04  | [Hàm (Function)](./lessons/04-ham/lesson.ts)                              | Kiểu tham số/giá trị trả về, tham số tuỳ chọn, function type   |
-| 05  | [Mảng, Tuple, Enum](./lessons/05-mang-tuple-enum/lesson.ts)               | Mảng có kiểu, tuple (mảng có cấu trúc cố định), enum           |
-| 06  | [Class trong TS](./lessons/06-class/lesson.ts)                            | `public`/`private`/`protected`, `readonly`, `implements`       |
-| 07  | [Generic](./lessons/07-generic/lesson.ts)                                 | Viết code dùng lại được cho NHIỀU kiểu dữ liệu khác nhau       |
-| 08  | [Union và Intersection](./lessons/08-union-intersection/lesson.ts)        | Kiểu `A \| B`, `A & B`, thu hẹp kiểu (narrowing)               |
-| 09  | [Utility Types](./lessons/09-utility-types/lesson.ts)                     | `Partial`, `Pick`, `Omit`, `Record`, `Readonly` có sẵn         |
-| 10  | [Dự án thực hành](./lessons/10-du-an-thuc-hanh/lesson.ts)                 | Kết hợp toàn bộ kiến thức: quản lý danh sách công việc có kiểu |
+| #   | Bài học                                                                              | Bạn sẽ học được gì                                              |
+| --- | ------------------------------------------------------------------------------------ | --------------------------------------------------------------- |
+| 02  | [Kiểu cơ bản](./lessons/02-kieu-co-ban/lesson.ts)                                    | Khai báo kiểu cho biến, `any` vs `unknown`, type inference      |
+| 03  | [Interface và Type Alias](./lessons/03-interface-va-type-alias/lesson.ts)            | Định nghĩa "hình dạng" của object, `interface` vs `type`        |
+| 04  | [Hàm (Function)](./lessons/04-ham/lesson.ts)                                         | Kiểu tham số/giá trị trả về, tham số tuỳ chọn, function type    |
+| 05  | [Mảng, Tuple, Enum](./lessons/05-mang-tuple-enum/lesson.ts)                          | Mảng có kiểu, tuple (mảng có cấu trúc cố định), enum            |
+| 06  | [Class trong TS](./lessons/06-class/lesson.ts)                                       | `public`/`private`/`protected`, `readonly`, `implements`        |
+| 07  | [Generic](./lessons/07-generic/lesson.ts)                                            | Viết code dùng lại được cho NHIỀU kiểu dữ liệu khác nhau        |
+| 08  | [Union và Intersection](./lessons/08-union-intersection/lesson.ts)                   | Kiểu `A \| B`, `A & B`, thu hẹp kiểu (narrowing)                |
+| 09  | [Utility Types](./lessons/09-utility-types/lesson.ts)                                | `Partial`, `Pick`, `Omit`, `Record`, `Readonly` có sẵn          |
+| 10  | [Dự án thực hành](./lessons/10-du-an-thuc-hanh/lesson.ts)                            | Kết hợp toàn bộ kiến thức: quản lý danh sách công việc có kiểu  |
+| 11  | [Type Guard & Validation](./lessons/11-type-guards-va-validation/lesson.ts)          | `unknown`, type predicate, assertion function, runtime boundary |
+| 12  | [keyof, Mapped & Conditional](./lessons/12-keyof-mapped-conditional/lesson.ts)       | `keyof`, indexed access, `infer`, mapped/template literal types |
+| 13  | [Async & API Typing](./lessons/13-async-api-typing/lesson.ts)                        | `Result<T,E>`, generic fetcher, `Awaited`, `ReturnType`         |
+| 14  | [Advanced Generic & infer](./lessons/14-advanced-generic-va-infer/lesson.ts)         | `KeysOfType`, conditional types, immutable generic utilities    |
+| 15  | [Branded & satisfies](./lessons/15-branded-template-literal-va-satisfies/lesson.ts)  | Brand ID, exhaustive config, template literal, `satisfies`      |
+| 16  | [Typed Event Bus & Repository](./lessons/16-typed-event-bus-va-repository/lesson.ts) | Event map, generic CRUD, unsubscribe, dependency contract       |
+| 17  | [Typed Chat Domain](./lessons/17-chat-domain-capstone/lesson.ts)                     | Reducer state machine, branded ID, Result, exhaustive action    |
 
 Học xong chặng này, hãy sang [`../03-react/README.md`](../03-react/README.md) — từ bài
 React 12 trở đi, bạn sẽ dùng lại TypeScript để viết component React an toàn hơn (`.tsx`).
+
+## 🧠 Tuyến chuyên sâu: cách học
+
+Ở bài 11 trở đi, luôn tách hai câu hỏi:
+
+- **Compile time**: compiler có chứng minh được kiểu này an toàn không?
+- **Runtime**: dữ liệu thật từ network/user có thực sự đúng như contract không?
+
+Hãy tập thói quen bắt đầu từ `unknown`, kiểm tra ở boundary, dùng discriminated union cho
+các trạng thái hợp lệ, và để compiler báo lỗi khi bạn thêm một variant nhưng quên xử lý.
+Không dùng `as` để che lỗi nếu chưa có kiểm tra runtime tương ứng.

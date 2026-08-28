@@ -63,7 +63,9 @@ function ViduyComponent() {
 //   rồi viết component `NhanVat` nhận props đó, hiển thị:
 //   <div><h4>{ten}</h4><p>Lớp {lop} — Điểm: {diem}</p></div>
 interface NhanVatProps {
-  // TODO: viết thuộc tính ở đây
+  ten: string;
+  lop: number;
+  diem: number;
 }
 function NhanVat(_props: NhanVatProps) {
   // TODO: viết JSX ở đây (xoá dòng return này)

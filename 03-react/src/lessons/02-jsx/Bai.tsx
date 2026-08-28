@@ -47,7 +47,12 @@ function VidyuJSX() {
 // TODO 1: Viết component `TheGiaoThiep(props: {ten: string, tuoi: number})` trả về
 //   1 thẻ <div> chứa <h3>{ten}</h3> và <p>Tuổi: {tuoi}</p>
 function TheGiaoThiep({ ten, tuoi }: { ten: string; tuoi: number }) {
-  return <div>{/* TODO: thêm <h3> với tên và <p> với tuổi */}</div>;
+  return (
+    <div>
+      <h3>{ten}</h3>
+      <p>Tuổi: {tuoi}</p>
+    </div>
+  );
 }
 
 // TODO 2: Viết component `NhanXetDiem(props: {diem: number})` trả về:
@@ -55,15 +60,20 @@ function TheGiaoThiep({ ten, tuoi }: { ten: string; tuoi: number }) {
 //   - Nếu diem >= 5: <p style={{ color: "orange" }}>Trung bình</p>
 //   - Ngược lại: <p style={{ color: "red" }}>Yếu</p>
 function NhanXetDiem({ diem }: { diem: number }) {
-  // TODO: viết JSX conditional rendering ở đây (if/else hoặc ternary)
-  return <p>Chưa cài đặt</p>;
+  if (diem >= 8) return <p style={{ color: "green" }}>Giỏi</p>;
+  if (diem >= 5) return <p style={{ color: "orange" }}>Trung bình</p>;
+  return <p style={{ color: "red" }}>Yếu</p>;
 }
 
 // TODO 3: Viết component `DanhSachTen(props: {cacTen: string[]})` dùng .map() để
 //   render một <ul> với mỗi tên là 1 <li key={ten}>{ten}</li>
 function DanhSachTen({ cacTen }: { cacTen: string[] }) {
   return (
-    <ul>{/* TODO: dùng cacTen.map((ten) => <li key={ten}>{ten}</li>) */}</ul>
+    <ul>
+      {cacTen.map((ten) => (
+        <li key={ten}>{ten}</li>
+      ))}
+    </ul>
   );
 }
 

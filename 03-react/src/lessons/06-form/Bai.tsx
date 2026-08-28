@@ -136,7 +136,7 @@ export function Bai06Form() {
   >([]);
 
   function chamDiem() {
-    const r = [];
+    const r: { mota: string; ok: boolean; chiTiet?: string }[] = [];
 
     // Test FormTinhTong
     const formTong = document.querySelector<HTMLFormElement>("#t-tongg form");
