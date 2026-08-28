@@ -1,0 +1,39 @@
+{
+  "name": "07-mongodb",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Chặng 7: Học MongoDB từ đầu đến nâng cao",
+  "type": "module",
+  "scripts": {
+    "bai01": "tsx lessons/bai01/lesson.ts",
+    "bai02": "tsx lessons/bai02/lesson.ts",
+    "bai03": "tsx lessons/bai03/lesson.ts",
+    "bai04": "tsx lessons/bai04/lesson.ts",
+    "bai05": "tsx lessons/bai05/lesson.ts",
+    "bai06": "tsx lessons/bai06/lesson.ts",
+    "bai07": "tsx lessons/bai07/lesson.ts",
+    "bai08": "tsx lessons/bai08/lesson.ts",
+    "bai09": "tsx lessons/bai09/lesson.ts",
+    "bai10": "tsx lessons/bai10/lesson.ts",
+    "dapan01": "tsx lessons/bai01/solution.ts",
+    "dapan02": "tsx lessons/bai02/solution.ts",
+    "dapan03": "tsx lessons/bai03/solution.ts",
+    "dapan04": "tsx lessons/bai04/solution.ts",
+    "dapan05": "tsx lessons/bai05/solution.ts",
+    "dapan06": "tsx lessons/bai06/solution.ts",
+    "dapan07": "tsx lessons/bai07/solution.ts",
+    "dapan08": "tsx lessons/bai08/solution.ts",
+    "dapan09": "tsx lessons/bai09/solution.ts",
+    "dapan10": "tsx lessons/bai10/solution.ts"
+  },
+  "dependencies": {
+    "mongodb": "^6.9.0",
+    "mongodb-memory-server": "^10.0.0",
+    "mongoose": "^8.24.4"
+  },
+  "devDependencies": {
+    "@types/node": "^22.7.5",
+    "tsx": "^4.19.1",
+    "typescript": "^5.6.3"
+  }
+}

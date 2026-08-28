@@ -1,0 +1,25 @@
+{
+  "name": "08-nodejs",
+  "version": "1.0.0",
+  "description": "Năm **2009**, **Ryan Dahl** nhận thấy Apache HTTP Server (web server phổ biến nhất lúc đó) xử lý mỗi request bằng 1 thread riêng — tốn RAM, chậm khi nhiều request đồng thời (đặc biệt là các I/O operations như đọc file, query DB).",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "express": "^5.2.1",
+    "express-validator": "^7.3.2",
+    "jsonwebtoken": "^9.0.3"
+  },
+  "devDependencies": {
+    "@types/bcrypt": "^6.0.0",
+    "@types/express": "^5.0.6",
+    "@types/jsonwebtoken": "^9.0.10",
+    "@types/node": "^26.4.0"
+  }
+}
